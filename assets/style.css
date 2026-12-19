@@ -1,0 +1,199 @@
+:root{--bg:#0a0707;--merah:#e0141e;--teks:#f4eeee;--redup:#a99c9c;--garis:#3a1a1d}
+*{box-sizing:border-box;margin:0}
+body{background:var(--bg);color:var(--teks);font:16px/1.7 Inter,sans-serif}
+a{color:inherit;text-decoration:none}
+nav{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;padding:18px 5%;border-bottom:1px solid var(--garis)}
+nav div{display:flex;flex-wrap:wrap;gap:22px}
+nav a{border-bottom:2px solid transparent;transition:.3s}
+nav a:hover,nav .aktif{border-color:var(--merah)}
+main{max-width:1100px;margin:auto;padding:0 5% 60px}
+h1,h2,.raksasa,.stat b,.kartu>b,.baris>b{font-family:Anton,Impact,sans-serif;font-weight:400;line-height:1.15}
+h2{font-size:1.5rem;margin-bottom:12px}
+.judul{font-size:clamp(2.6rem,9vw,6rem);color:var(--merah);margin:40px 0 24px}
+.hero{position:relative;display:grid;grid-template-columns:1fr auto;align-items:end;gap:20px;min-height:640px;padding:28vw 0 40px;overflow:hidden;border-bottom:1px solid var(--garis)}
+.raksasa{position:absolute;top:0;left:0;width:100%;text-align:center;font-size:min(23vw,270px);background:linear-gradient(var(--merah),#3a0306);-webkit-background-clip:text;background-clip:text;color:transparent;animation:naik 1s ease}
+.foto{position:absolute;bottom:0;left:50%;translate:-50% 0;height:85%;max-width:none;filter:drop-shadow(0 0 30px #000)}
+.intro{position:relative;max-width:360px;text-shadow:0 2px 8px #000}
+.halo{font:600 2rem Caveat,cursive}
+.intro h1{font-size:clamp(3rem,8vw,5rem);text-transform:uppercase}
+.ketik{color:var(--merah);font-size:1.25rem;font-weight:600;min-height:2em}
+.stat{position:relative;list-style:none;padding:0;text-shadow:0 2px 8px #000}
+.stat li{border-bottom:1px solid var(--garis);padding:12px 0}
+.stat b{font-size:2.4rem;color:var(--merah);margin-right:12px}
+.dua{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:48px;padding-top:40px}
+em{display:block;color:var(--merah);font-style:normal}
+.skill{display:flex;flex-wrap:wrap;gap:10px;padding:0;margin-top:18px;list-style:none}
+.skill li{border:1px solid var(--garis);border-radius:6px;padding:4px 14px;transition:.3s}
+.skill li:hover{background:var(--merah);transform:translateY(-4px)}
+.proses{padding-left:24px}
+.proses li{padding:0 0 16px 8px}
+.proses li::marker{color:var(--merah)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px}
+.thumb{aspect-ratio:16/10;overflow:hidden;border:1px solid var(--garis);display:grid;place-items:center;background:linear-gradient(135deg,#4a070b,#110809)}
+.thumb img{width:100%;height:100%;object-fit:cover}
+.thumb>*{transition:.5s}
+.thumb span{font:2rem Anton,sans-serif}
+.kartu:hover .thumb>*{transform:scale(1.1)}
+.kartu>b{float:left;font-size:2.6rem;color:var(--merah);margin:12px 16px 0 0}
+.kartu h2{margin:14px 0 0}
+p{color:var(--redup)}
+.baris{display:flex;gap:28px;padding:24px 0;border-bottom:1px solid var(--garis)}
+.baris>b{font-size:2.4rem;color:var(--merah)}
+.kontak{list-style:none;padding:0;margin-top:24px}
+.kontak li{padding:18px 0;border-bottom:1px solid var(--garis);font-size:1.3rem;overflow-wrap:anywhere}
+.kontak a{display:block;transition:.3s}
+.kontak a:hover{color:var(--merah);padding-left:14px}
+.muncul{opacity:0;translate:0 30px;transition:opacity .6s,translate .6s}
+.muncul.tampil{opacity:1;translate:0}
+footer{text-align:center;padding:24px;border-top:1px solid var(--garis);color:var(--redup)}
+@keyframes naik{from{opacity:0;transform:translateY(60px)}}
+@media(max-width:700px){.hero{grid-template-columns:1fr;min-height:0}.foto{position:relative;left:50%;height:auto;width:80%}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+html{scroll-behavior:smooth}
+section[id]{scroll-margin-top:80px}
+nav{position:sticky;top:0;z-index:5;background:var(--bg)}
+.merek{display:flex;align-items:center;gap:10px}
+.bar{display:grid;grid-template-columns:30px 1fr auto;gap:6px 12px;align-items:center;margin-top:16px}
+.bar i{grid-column:1/-1;height:8px;background:var(--garis);border-radius:8px;overflow:hidden}
+.bar u{display:block;height:100%;background:var(--merah);transform:scaleX(0);transform-origin:left;transition:transform 1.2s}
+.bar.tampil u{transform:scaleX(1)}
+.waktu{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+.waktu article{padding:26px;border:1px solid var(--garis);border-top:4px solid var(--merah);border-radius:12px;background:linear-gradient(160deg,#2a0a0d,#0f0909)}
+.waktu article:hover{box-shadow:0 0 30px #e0141e66}
+.waktu span{float:right;font-size:2.4rem;color:#ffcb47}
+.waktu b{font:2.6rem Anton,sans-serif;color:var(--merah)}
+.rak{display:flex;gap:34px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 calc(50% - 120px) 24px;scrollbar-width:none;background:linear-gradient(#999,#555) top 10px left/100% 7px no-repeat}
+.gantung{flex:0 0 240px;scroll-snap-align:center;position:relative;padding-top:80px;text-align:center;transform-origin:top;transition:transform .4s}
+.gantung::before{content:"";position:absolute;top:2px;left:calc(50% - 12px);width:18px;height:34px;border:3px solid #ccc;border-bottom:0;border-radius:14px 14px 0 0}
+.gantung::after{content:"";position:absolute;top:34px;left:10%;width:80%;height:46px;background:#ccc;clip-path:polygon(50% 0,100% 100%,97% 100%,50% 9%,3% 100%,0 100%)}
+.gantung:hover{animation:ayun 1.2s ease-in-out}
+.gantung .thumb{aspect-ratio:3/4;border-radius:10px}
+.tombol{display:flex;justify-content:center;gap:16px}
+.tombol button{width:52px;height:52px;border-radius:50%;border:1px solid var(--merah);background:none;color:var(--teks);font-size:1.4rem;cursor:pointer}
+.tombol button:hover{background:var(--merah)}
+@keyframes ayun{25%{transform:rotate(4deg)}50%{transform:rotate(-3deg)}75%{transform:rotate(1.5deg)}}
+
+/* ===== Achievement: peta ===== */
+.petunjuk{margin:-8px 0 18px}
+.peta{position:relative;height:300px;border:1px solid var(--garis);border-radius:14px;overflow:hidden;
+  background:
+    radial-gradient(circle at 20% 30%,#2a0a0d,transparent 60%),
+    linear-gradient(var(--garis) 1px,transparent 1px) 0 0/40px 40px,
+    linear-gradient(90deg,var(--garis) 1px,transparent 1px) 0 0/40px 40px,#0f0909}
+.peta svg{position:absolute;inset:0;width:100%;height:100%}
+.peta path{fill:none;stroke:var(--merah);stroke-width:3;stroke-dasharray:3 9;stroke-linecap:round}
+.titik{position:absolute;translate:-50% -50%;display:flex;flex-direction:column;align-items:center;gap:6px;background:none;border:0;color:var(--teks);cursor:pointer;padding:8px}
+.titik i{width:26px;height:26px;border-radius:50%;background:var(--merah);border:4px solid var(--bg);box-shadow:0 0 0 2px var(--merah),0 0 22px #e0141eaa;transition:.3s}
+.titik b{font:1.6rem Anton,sans-serif;text-shadow:0 2px 8px #000}
+.titik:hover i,.titik:focus-visible i{transform:scale(1.25)}
+.titik.aktif i{background:#ffcb47;box-shadow:0 0 0 2px #ffcb47,0 0 28px #ffcb47aa}
+.titik.aktif b{color:#ffcb47}
+.titik:focus-visible,.menu-org button:focus-visible,.kembali:focus-visible{outline:2px solid #ffcb47;outline-offset:2px}
+.rincian{margin-top:20px;padding:26px;border:1px solid var(--garis);border-top:4px solid var(--merah);border-radius:12px;background:linear-gradient(160deg,#2a0a0d,#0f0909);animation:naik .5s ease}
+.rincian[hidden],.detail-org[hidden],.menu-org[hidden]{display:none}
+.rincian h3{font:1.8rem Anton,sans-serif;color:var(--merah);margin-bottom:8px}
+.rincian ul{list-style:none;padding:0}
+.rincian li{display:grid;grid-template-columns:1fr auto;gap:2px 16px;padding:14px 0;border-bottom:1px solid var(--garis)}
+.rincian li:last-child{border:0}
+.rincian li b{font-size:1.1rem}
+.rincian .posisi{color:#ffcb47;font-weight:600;text-align:right}
+.rincian small{grid-column:1/-1;color:var(--redup)}
+
+/* ===== Organisasi: layar ===== */
+.monitor{max-width:820px;margin:0 auto}
+.layar{min-height:360px;border:10px solid #1d1214;border-bottom-width:14px;border-radius:16px;background:linear-gradient(160deg,#2a0a0d,#0f0909);box-shadow:0 0 40px #e0141e33;padding:22px;display:flex;flex-direction:column;justify-content:center}
+.menu-org{display:grid;gap:12px}
+.menu-org button{display:flex;justify-content:space-between;align-items:center;gap:12px;text-align:left;padding:16px 18px;border:1px solid var(--garis);border-radius:10px;background:#0f0909;color:var(--teks);font:inherit;cursor:pointer;transition:.3s}
+.menu-org button:hover{background:var(--merah);border-color:var(--merah);transform:translateX(6px)}
+.menu-org small{color:var(--redup)}
+.menu-org button:hover small{color:var(--teks)}
+.detail-org{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:center;animation:naik .5s ease}
+.detail-org figure{aspect-ratio:4/3;border:1px solid var(--garis);border-radius:10px;overflow:hidden;display:grid;place-items:center;background:linear-gradient(135deg,#4a070b,#110809)}
+.detail-org img{width:100%;height:100%;object-fit:cover}
+.detail-org figure span{font:3rem Anton,sans-serif;color:var(--teks)}
+.detail-org h3{font:1.8rem Anton,sans-serif;line-height:1.2}
+.detail-org small{color:var(--redup)}
+.kembali{margin-top:16px;padding:8px 16px;border:1px solid var(--merah);border-radius:999px;background:none;color:var(--teks);font:inherit;cursor:pointer}
+.kembali:hover{background:var(--merah)}
+.kaki{width:90px;height:34px;margin:0 auto;background:linear-gradient(#2b1b1e,#1d1214)}
+.kaki::after{content:"";display:block;width:220px;height:10px;margin:34px 0 0 -65px;border-radius:8px;background:#2b1b1e}
+.monitor{padding-bottom:12px}
+@media(max-width:700px){.peta{height:260px}.titik b{font-size:1.3rem}.detail-org{grid-template-columns:1fr}.rincian li{grid-template-columns:1fr}.rincian .posisi{text-align:left}}
+
+/* ===== Layar organisasi: lebih menonjol ===== */
+.monitor{max-width:980px}
+.layar{min-height:440px;padding:32px;border:12px solid #8a7f80;border-bottom-width:18px;border-radius:20px;
+  background:radial-gradient(ellipse at 50% 0,#7a0f16 0,#3a070b 55%,#1b0508 100%);
+  box-shadow:0 0 0 2px #cfc5c6,0 0 70px #e0141e88,inset 0 0 60px #00000088;position:relative}
+.layar::before{content:"";position:absolute;inset:0;border-radius:8px;pointer-events:none;background:repeating-linear-gradient(0deg,#ffffff08 0 2px,transparent 2px 4px)}
+.menu-org{gap:16px}
+.menu-org button{padding:22px 24px;font-size:1.25rem;background:#1b0508;border:2px solid #e0141e;box-shadow:0 0 18px #e0141e44}
+.menu-org button b{font-size:1.3rem}
+.menu-org small{font-size:1rem;color:#e7d6d6}
+.menu-org button:hover{background:var(--merah);transform:scale(1.02)}
+.detail-org{gap:32px}
+.detail-org figure{border:2px solid #e0141e;box-shadow:0 0 24px #e0141e66}
+.detail-org h3{font-size:2.4rem}
+.detail-org em{font-size:1.3rem;font-weight:600;color:#ffcb47}
+.detail-org p{color:#eadada;font-size:1.05rem}
+.detail-org small{color:#e7d6d6;font-size:.95rem}
+.kaki{background:linear-gradient(#9a8f90,#6d6364);width:110px}
+.kaki::after{background:#8a7f80;width:260px;margin-left:-75px}
+@media(max-width:700px){.layar{padding:18px;border-width:8px 8px 14px;min-height:0}.detail-org h3{font-size:1.9rem}.menu-org button{padding:16px}}
+
+/* lencana inisial untuk skill tanpa logo */
+.lencana{display:grid;place-items:center;width:30px;height:30px;border-radius:7px;background:linear-gradient(135deg,#e0141e,#5a070c);color:#fff;font:.8rem Anton,sans-serif;letter-spacing:.5px}
+/* Bagian bawah foto memudar */
+.foto{
+  -webkit-mask-image:linear-gradient(to bottom,#000 60%,transparent 98%);
+  mask-image:linear-gradient(to bottom,#000 60%,transparent 98%);
+}
+
+/* Foto lebih besar di laptop */
+@media(min-width:701px){
+  .hero{min-height:780px}
+  .foto{height:98%}
+}
+
+/* Foto lebih besar di HP */
+@media(max-width:700px){
+  .foto{width:100%}
+}
+/* Geser foto ke kanan (khusus laptop) */
+@media(min-width:701px){
+  .foto{left:60%}
+}
+
+/* Tulisan PORTFOLIO menyesuaikan lebar bagian hero */
+.hero{container-type:inline-size}
+.raksasa{font-size:25cqw;white-space:nowrap}
+
+/* judul proyek panjang di kartu */
+.gantung .thumb span{font-size:1.15rem;line-height:1.3;padding:14px;text-align:center}
+.gantung h3{font-size:1rem;margin:10px 0 4px}
+.gantung p{font-size:.85rem;opacity:.8}
+
+/* ===== Stat rapi: kolom lebar tetap, angka di atas label, tidak menabrak foto ===== */
+.hero{grid-template-columns:1fr 210px}
+.stat{width:210px;margin:0;z-index:2}
+.stat li{display:flex;flex-direction:column;gap:2px;line-height:1.35;font-size:.9rem}
+.stat b{display:block;margin:0;font-size:2.2rem}
+.stat li.stat-teks b{font-size:1.45rem;letter-spacing:.5px;text-transform:uppercase}
+.stat span{overflow-wrap:anywhere}
+/* foto tidak masuk ke area kolom stat */
+@media(min-width:701px){.foto{left:52%}}
+@media(min-width:701px) and (max-width:1000px){.foto{left:44%;height:88%}}
+@media(max-width:700px){.hero{grid-template-columns:1fr}.stat{width:100%}}
+
+/* ===== Proyek: frame seragam, warna cream menyatu ===== */
+.merek img{border-radius:10px}
+.rak{background:linear-gradient(#e8dcc4,#c9b99a) top 10px left/100% 7px no-repeat}
+.gantung::before{border-color:#e8dcc4}
+.gantung::after{background:#e8dcc4}
+.gantung .thumb{aspect-ratio:3/4;padding:12px;background:#f3e7cf;border:3px solid #dccfb0;border-radius:6px;box-shadow:0 8px 18px #000a;display:block}
+.gantung .thumb img{width:100%;height:100%;object-fit:contain;background:#fbf3e2;border:2px solid #dccfb0;border-radius:3px;padding:4px}
+.gantung .thumb span{display:grid;place-items:center;width:100%;height:100%;background:#fbf3e2;border:2px solid #dccfb0;color:#2a1a14}
+.gantung:hover .thumb>*{transform:none}
+
+/* foto proyek seragam: semua mengisi bidang yang sama */
+.gantung .thumb img{object-fit:cover;object-position:center;padding:0;background:#fbf3e2}
