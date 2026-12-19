@@ -58,7 +58,7 @@ $organisasi = [
         "Forum Awardee Beasiswa Unggulan Malang Raya",
         "Staf Divisi Media dan Informasi",
         "2026",
-        "assets/org1.jpeg",
+        "assets/org4.jpeg",
         "Mengelola media publikasi organisasi melalui pembuatan poster dan bumper acara serta berhasil mempublikasikan lebih dari 10 konten melalui Instagram Feed dan Story."
     ],
     [
