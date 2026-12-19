@@ -81,6 +81,7 @@ $organisasi = [
 $proyek=[
   ["Ecotrawas Tourism","Project pariwisata berkelanjutan","https://www.instagram.com/ecotrawas.tourism?evlk=NXhmeWk5dTNhZGxn","assets/proyek/9.png"],
   ["Frutiva","Project kewirausahaan (PKM)","https://www.instagram.com/frutiva_pkmkum?avpt=MW43cWcxcnJvNWppcQ==","assets/proyek/10.png"],
+  ["Prediksi Kelulusan Mahasiswa","Machine Learning dengan XGBoost","https://github.com/khoirul637/prediksikelulusansiswa/","assets/proyek/13.png"],
   ["Dashboard Analisis Penjualan","Dashboard Excel","https://docs.google.com/spreadsheets/d/1QR9EbF9GqAJCA8KXQP2cBeZwQ5vw43Gs/edit?usp=sharing&ouid=117891857030837444410&rtpof=true&sd=true","assets/proyek/12.png"],
   ["Cleaning Data Penjualan","Pengolahan Data Excel","https://docs.google.com/spreadsheets/d/1P2VnEvfeSo9R7C8cuBhLIiGsaiLbE4zw/edit?usp=sharing&ouid=117891857030837444410&rtpof=true&sd=true","assets/proyek/11.png"],
   ["Distribusi Mahasiswa FMIPA TA 2025/2026","Dashboard Looker Studio","https://datastudio.google.com/reporting/ab95b32d-8f52-4a81-8515-1c5c97d262df","assets/proyek/1.png"],
