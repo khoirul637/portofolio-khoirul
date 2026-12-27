@@ -85,6 +85,7 @@ $proyek=[
   ["Dashboard Analisis Penjualan","Dashboard Excel","https://docs.google.com/spreadsheets/d/1QR9EbF9GqAJCA8KXQP2cBeZwQ5vw43Gs/edit?usp=sharing&ouid=117891857030837444410&rtpof=true&sd=true","assets/proyek/12.png"],
   ["Cleaning Data Penjualan","Pengolahan Data Excel","https://docs.google.com/spreadsheets/d/1P2VnEvfeSo9R7C8cuBhLIiGsaiLbE4zw/edit?usp=sharing&ouid=117891857030837444410&rtpof=true&sd=true","assets/proyek/11.png"],
   ["Distribusi Penjualan Kopi 2026","Dashboard Looker Studio","https://datastudio.google.com/reporting/aaada7af-2e8b-4c43-8910-8871bf5fc71f","assets/proyek/Screenshot 2026-12-27 142445.png"],
+  ["Dashboard Analisis Bencana Jawa Timur 2023-2025","Dashboard Looker Studio","https://datastudio.google.com/reporting/2fa785ee-5984-43c1-b776-59ec6c93bd83","assets/proyek/Screenshot 2026-12-27 202856.png"],
   ["Distribusi Mahasiswa FMIPA TA 2025/2026","Dashboard Looker Studio","https://datastudio.google.com/reporting/ab95b32d-8f52-4a81-8515-1c5c97d262df","assets/proyek/1.png"],
   ["Distribusi Bakat Minat Mahasiswa FMIPA TA 2025/2026","Dashboard Looker Studio","https://datastudio.google.com/reporting/5e44b4a0-eada-4047-b2da-78b28914c382","assets/proyek/2.png"],
   ["Dashboard Analisis Online Retail","Dashboard Looker Studio","https://datastudio.google.com/reporting/a8310ca5-2d57-4689-8bdb-403bf6de1fea","assets/proyek/3.png"],
