@@ -90,7 +90,7 @@ $proyek=[
   ["Distribusi Bakat Minat Mahasiswa FMIPA TA 2025/2026","Dashboard Looker Studio","https://datastudio.google.com/reporting/5e44b4a0-eada-4047-b2da-78b28914c382","assets/proyek/2.png"],
   ["Dashboard Analisis Online Retail","Dashboard Looker Studio","https://datastudio.google.com/reporting/a8310ca5-2d57-4689-8bdb-403bf6de1fea","assets/proyek/3.png"],
   ["Platform Business Intelligence VISTRA untuk UMKM","Aplikasi web (Google Apps Script)","https://script.google.com/macros/s/AKfycbzRhlFBUTnq_UX_l62Wp5bWh8NafkL8_1ou8NQNYExwrtXG05dhh0pUgcpiErRZmIhQFw/exec","assets/proyek/4.png"],
-  ["PanenBid: Platform Lelang Hasil Panen Jawa Timur","Aplikasi web (InfinityFree dan PHP)","https://panenbid.infinityfreeapp.com/","assets/proyek/Screenshot 2026-12-30 210817 - Copy.png"],
+  ["PanenBid: Platform Lelang Hasil Panen Jawa Timur","Aplikasi web (InfinityFree dan PHP)","https://panenbid.infinityfreeapp.com/","assets/proyek/panenbid.png"],
   ["Poster Analisis KPI Malang","Poster analisis data","https://drive.google.com/file/d/1E_oVAPljdX2GP-R7U8jw4KSpdO0dT9vI/view?usp=sharing","assets/proyek/5.png"],
   ["Laporan Pemodelan ARMA, ARIMA, dan SARIMA pada Data Deret Waktu","Laporan analisis","https://drive.google.com/file/d/1iY2tu4lykbYL5ZP-hvuXbB8ymPP1TRtL/view?usp=sharing","assets/proyek/6.png"],
   ["Laporan Analisis Preferensi Penggunaan Smart Gate UM Menggunakan AHP","Laporan analisis","https://drive.google.com/file/d/1PbVy7o_V8StoPCx001uM_o0utg_T1bKY/view?usp=drivesdk","assets/proyek/7.png"],
